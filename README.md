@@ -1,5 +1,5 @@
 # 💫 About Me:
-QA Engineer @Wipro 3+ Years in Software Testing<br>Focused on building strong problem-solving ability<br>Interested in scalable systems & quailty engineering<br>Working consistently towards techincal depth<br>Learning. Improving. Comparing with myself.
+QA Engineer @Wipro 3.10 Years in Software Testing<br>Focused on building strong problem-solving ability<br>Interested in scalable systems & quailty engineering<br>Working consistently towards techincal depth<br>Learning. Improving. Comparing with myself.
 
 
 ## 🌐 Socials:
